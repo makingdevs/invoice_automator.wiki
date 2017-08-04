@@ -1,5 +1,7 @@
 # Main configuration
 
+Put this on `$USER_HOME/.automator/configuration.groovy`
+
 ```groovy
 development {
   mail{
